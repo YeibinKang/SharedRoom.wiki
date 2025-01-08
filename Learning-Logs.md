@@ -1,0 +1,1 @@
+Hi! This is a page for writing about what I've learned through this application.
