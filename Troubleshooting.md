@@ -10,4 +10,6 @@ While deploying the app in Vercel
 4. Login/LogOut button in the Navigation bar.
 
 5. My Page doesn't work even after the user logs in.
+> It's caused because of a database connection problem. I used local PostrgeSQL and I need a cloud database service such as Supabase.
+
 
